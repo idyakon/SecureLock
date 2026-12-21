@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Secure Lock</string>
+    <string name="tile_label">Secure Lock</string>
+    <string name="admin_description">Это разрешение используется только для блокировки экрана по нажатию плитки Secure Lock.</string>
+</resources>
