@@ -147,9 +147,9 @@ class MainActivity : Activity() {
         val adminActive = policyManager.isAdminActive(adminComponent)
         val listenerActive = hasNotificationAccess()
         statusText.text = "Администратор: " +
-            if (adminActive) "включён" else "не включён" +
+            (if (adminActive) "включён" else "не включён") +
             "\nДоступ к уведомлениям: " +
-            if (listenerActive) "разрешён" else "не разрешён"
+            (if (listenerActive) "разрешён" else "не разрешён")
         adminButton.isEnabled = !adminActive
         adminButton.text = if (adminActive) "Права администратора включены" else "1. Включить права администратора"
         notificationButton.text = if (listenerActive) {
